@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import logo from '../../img/logo.png'
-import { CiSearch } from "react-icons/ci";
+import logo from '../../img/logo1.png'
+import { IoSearch } from "react-icons/io5";
 import { CiHeart } from "react-icons/ci";
 import { IoCartOutline } from "react-icons/io5";
 import './header.css'
@@ -16,7 +16,7 @@ function TopHeader() {
 
         <form action="" className="search-box">
             <input type="text" name='search' id='search' placeholder='Search For Products' />
-            <button type='sumit'> <CiSearch /> </button>
+            <button type='sumit'> <IoSearch /> </button>
         </form>
 
         <div className="headericon">
